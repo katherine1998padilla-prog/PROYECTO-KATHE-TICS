@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exotique Travelers - Intelligent Booking</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="page">
+        <section class="hero">
+            <h1>Exotique Travelers</h1>
+            <p>We make it happen</p>
+            <button onclick="showBookingForm()">Plan Your Experience</button>
+        </section>
+
+        <section id="booking-section" class="panel" style="display: none;">
+            <h2>Book Online</h2>
+            <p>Enter your destination, travel dates and preferences to unlock a curated itinerary.</p>
+            <form id="booking-form" class="form">
+                <label class="label">
+                    Destination
+                    <select id="destination" required>
+                        <option value="Medellin">Medellín</option>
+                        <option value="Cartagena">Cartagena</option>
+                    </select>
+                </label>
+                <label class="label">
+                    Travel Dates
+                    <input type="text" id="travelDates" placeholder="May 10 - May 16" required />
+                </label>
+                <label class="label">
+                    Number of Travelers
+                    <select id="travelers">
+                        <option value="1">1 Person</option>
+                        <option value="2" selected>2 People</option>
+                        <option value="3">3 People</option>
+                        <option value="4">4 People</option>
+                        <option value="5">5 People</option>
+                        <option value="6">6 People</option>
+                        <option value="7">7 People</option>
+                        <option value="8">8 People</option>
+                        <option value="9">9 People</option>
+                        <option value="10">10 People</option>
+                        <option value="11">11 People</option>
+                        <option value="12">12 People</option>
+                        <option value="13">13 People</option>
+                        <option value="14">14 People</option>
+                        <option value="15">15 People</option>
+                        <option value="16">16 People</option>
+                        <option value="17">17 People</option>
+                        <option value="18">18 People</option>
+                        <option value="19">19 People</option>
+                        <option value="20">20 People</option>
+                        <option value="21">21 People</option>
+                        <option value="22">22 People</option>
+                        <option value="23">23 People</option>
+                        <option value="24">24 People</option>
+                        <option value="25">25 People</option>
+                        <option value="26">26 People</option>
+                        <option value="27">27 People</option>
+                        <option value="28">28 People</option>
+                        <option value="29">29 People</option>
+                        <option value="30">30 People</option>
+                        <option value="31">31 People</option>
+                        <option value="32">32 People</option>
+                        <option value="33">33 People</option>
+                        <option value="34">34 People</option>
+                        <option value="35">35 People</option>
+                        <option value="36">36 People</option>
+                        <option value="37">37 People</option>
+                        <option value="38">38 People</option>
+                        <option value="39">39 People</option>
+                        <option value="40">40 People</option>
+                    </select>
+                </label>
+                <label class="label">
+                    Travel Type
+                    <select id="travelType" onchange="toggleOtherInput()">
+                        <option value="bachelorette">Bachelorette Party</option>
+                        <option value="bachelor">Bachelor Party</option>
+                        <option value="birthday">Birthday Celebration</option>
+                        <option value="other">Other</option>
+                    </select>
+                </label>
+                <label class="label">
+                    Accommodation Preference
+                    <select id="accommodation">
+                        <option value="hotel">Hotel</option>
+                        <option value="penthouse">Penthouse</option>
+                        <option value="apartment">Apartment</option>
+                    </select>
+                </label>
+                <label class="label" id="otherTypeLabel" style="display: none;">
+                    Please specify
+                    <input type="text" id="otherType" placeholder="e.g., Anniversary, Reunion, etc." />
+                </label>
+                <button type="submit">Personalize My Experience</button>
+            </form>
+            <div id="status" class="status"></div>
+        </section>
+
+        <section id="recommendations-section" class="recommendation-area" style="display: none;">
+            <div class="card">
+                <h3>Your Curated Experience</h3>
+                <p id="profile-info">Complete the intake form to receive bespoke recommendations.</p>
+            </div>
+            <div id="recommendations-list"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
